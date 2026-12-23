@@ -8,8 +8,8 @@ window.PRODUCTS = [
  {id:6,name:'Adaptateur Compact',category:'chargeurs',price:69,tag:'Essentiel',image:'https://images.unsplash.com/photo-1609592424824-8a4a3f6d8f1a?auto=format&fit=crop&w=800&q=85',description:'Un adaptateur compact et facile à transporter.'},
  {id:7,name:'Câble Lightning',category:'cables',price:59,tag:'Sélection',image:'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=800&q=85',description:'Câble pour appareils compatibles Lightning.'},
  {id:8,name:'Coque Transparente',category:'coques',price:69,tag:'Populaire',image:'https://images.unsplash.com/photo-1601593346740-925612772716?auto=format&fit=crop&w=800&q=85',description:'Un style discret qui laisse voir votre téléphone.'},
- {id:9,name:'Coque Transparente',category:'coques',price:69,tag:'Populaire',image:'22.jpeg',description:'Un style discret qui laisse voir votre téléphone.'},
- {id:10,name:'Coque Transparente',category:'coques',price:69,tag:'Populaire',image:'32.jpeg',description:'Un style discret qui laisse voir votre téléphone.'},
- {id:11,name:'Coque Transparente',category:'coques',price:69,tag:'Populaire',image:'42.jpeg',description:'Un style discret qui laisse voir votre téléphone.'},
+ {id:9,name:'Coque Transparente',category:'coques',price:60,tag:'Populaire',image:'22.jpeg',description:'Un style discret qui laisse voir votre téléphone.'},
+ {id:10,name:'Coque Transparente',category:'coques',price:60,tag:'Populaire',image:'32.jpeg',description:'Un style discret qui laisse voir votre téléphone.'},
+ {id:11,name:'Coque Transparente',category:'coques',price:60,tag:'Populaire',image:'42.jpeg',description:'Un style discret qui laisse voir votre téléphone.'},
  {id:12,name:'Coque Transparente',category:'coques',price:69,tag:'Populaire',image:'https://images.unsplash.com/photo-1601593346740-925612772716?auto=format&fit=crop&w=800&q=85',description:'Un style discret qui laisse voir votre téléphone.'}
 ];
